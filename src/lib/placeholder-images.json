@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Big Buck Bunny thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1718211766261-bdbc5e37d5b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyYWJiaXQlMjBuYXR1cmV8ZW58MHx8fHwxNzYxMTY4NzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rabbit nature"
+    },
+    {
+      "id": "2",
+      "description": "Elephants Dream thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1682268294037-349d71d5565e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMG1hY2hpbmV8ZW58MHx8fHwxNzYxMTgxMzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract machine"
+    },
+    {
+      "id": "3",
+      "description": "Sintel thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1759457467746-a5658c2c3a83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYW50YXN5JTIwZHJhZ29ufGVufDB8fHx8MTc2MTA4ODY4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy dragon"
+    },
+    {
+      "id": "4",
+      "description": "Tears of Steel thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2ktZmklMjByb2JvdHxlbnwwfHx8fDE3NjEwODg2ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi robot"
+    },
+    {
+      "id": "5",
+      "description": "For Bigger Blazes thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1727593458591-aed56a590222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGZpcmV8ZW58MHx8fHwxNzYxMTQxOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract fire"
+    },
+    {
+      "id": "6",
+      "description": "For Bigger Escapes thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1611307742746-43cbea512c37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuYXR1cmUlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzYxMTY0MTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature landscape"
+    },
+    {
+      "id": "7",
+      "description": "For Bigger Fun thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZW9wbGUlMjBwYXJ0eXxlbnwwfHx8fDE3NjExODEzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "people party"
+    },
+    {
+      "id": "8",
+      "description": "For Bigger Joyrides thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1583008581453-4330952c66ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXIlMjByYWNlfGVufDB8fHx8MTc2MTE4MTM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car race"
+    },
+    {
+      "id": "9",
+      "description": "We Are Going On Bullrun thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1679395608214-f1de4a7dbf96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZHZlbnR1cmUlMjBmYW50YXN5fGVufDB8fHx8MTc2MTExNjkwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "adventure fantasy"
+    },
+    {
+      "id": "10",
+      "description": "What Car? thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1704952573772-2a996fe6f38f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYXIlMjBzdHJlZXR8ZW58MHx8fHwxNzYxMTQ0MDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car street"
+    },
+    {
+      "id": "11",
+      "description": "Subaru Outback On Street thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1528748480340-5c7872be1b06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXIlMjBkaXJ0fGVufDB8fHx8MTc2MTE4MTM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car dirt"
+    }
+  ]
 }
